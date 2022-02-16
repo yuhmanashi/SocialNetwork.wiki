@@ -1,8 +1,8 @@
 # Welcome to the SocialNetwork wiki!
 
-## Design Docs
-
 [SocialNetwork Heroku]() (WIP)
+
+## Design Docs
 
 - [MVP List](https://github.com/yuhmanashi/SocialNetwork/wiki/MVP-List)
 - [Database Schema](https://github.com/yuhmanashi/SocialNetwork/wiki/Database-Schema)
