@@ -14,6 +14,8 @@
 | `update_date` | datatime | not null |
 
 - `user` `has_many` `friends`
+- `user` `has_many` `posts`
+- `user` `has_many` `comments`
 
 -------------------------------------------------------------------------------------
 
@@ -27,7 +29,7 @@
 | `update_date` | datatime | not null |
 
 - `user_id` refers to `user`
-- `friend_id` refers by `user`
+- `friend_id` refers to `user`
 
 -------------------------------------------------------------------------------------
 
@@ -41,6 +43,7 @@
 | `update_date` | datatime | not null |
 
 - `author_id` refers to `user`
+- `post` `has_many` `comments`
 
 -------------------------------------------------------------------------------------
 
