@@ -21,21 +21,40 @@
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | string | not null, indexed, foreign key |
-| `friend_id` | string | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `friend_id` | integer | not null, indexed, foreign key |
 | `created_at` | datatime | not null |
 | `update_date` | datatime | not null |
 
-- `user` referenced by `user_id`
-- friend `user` referenced `friend_id`
+- `user_id` refers to `user`
+- `friend_id` refers by `user`
 
 -------------------------------------------------------------------------------------
 
-# `Friends`
+# `Posts`
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | string | not null, indexed, foreign key |
-| `friend_id` | string | not null, indexed, foreign key |
+| `body` | text | not null |
+| `author_id` | integer | not null, indexed, foreign key |
 | `created_at` | datatime | not null |
 | `update_date` | datatime | not null |
+
+- `author_id` refers to `user`
+
+-------------------------------------------------------------------------------------
+
+# `Comments`
+| **column name** | **data type** | **details** |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `body` | text | not null |
+| `author_id` | integer | not null, indexed, foreign key |
+| `post_id` | integer | not null, indexed, foreign key |
+| `parent_comment_id` | integer | optional, indexed, foreign key |
+| `created_at` | datatime | not null |
+| `update_date` | datatime | not null |
+
+- `author_id` refers to `user`
+- `post_id` refers to `post`
+- `parent_comment_id` refers to a parent `comment` 
