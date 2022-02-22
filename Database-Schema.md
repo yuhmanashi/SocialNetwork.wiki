@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
@@ -19,7 +19,7 @@
 
 -------------------------------------------------------------------------------------
 
-## `Friends`
+## `friends`
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
@@ -33,7 +33,7 @@
 
 -------------------------------------------------------------------------------------
 
-## `Posts`
+## `posts`
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
@@ -47,7 +47,7 @@
 
 -------------------------------------------------------------------------------------
 
-## `Comments`
+## `comments`
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
