@@ -29,15 +29,15 @@
                 authorId: 1,
                 postId: 1,
             }
-        },
-        session: {
-            currentUser: 1
-        },
-        ui: {
-            modalOpen: true
-        },
-        errors: {
-            login: ["Invalid credentials"]
         }
+    },
+    session: {
+        currentUser: 1
+    },
+    ui: {
+        modalOpen: true
+    },
+    errors: {
+        login: ["Invalid credentials"]
     }
 }
